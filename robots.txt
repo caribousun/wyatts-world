@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://caribousun.github.io/wyatts-world/sitemap.xml
+Sitemap: https://caribousun.github.io/wyatts-world/video-sitemap.xml
